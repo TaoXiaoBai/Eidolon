@@ -48,15 +48,15 @@ cargo build
 ### 渲染图片
 
 ```bash
-cargo run -- render resources/bingling_sama.png --nametag BinglingTX
+cargo run -p eidolon-cli -- render resources/bingling_sama.png --nametag BinglingTX
 
-cargo run -- render resources/bingling_sama.png walk.gif --animate --posture walk
+cargo run -p eidolon-cli -- render resources/bingling_sama.png walk.gif --animate --posture walk
 ```
 
 ### 窗口预览
 
 ```bash
-cargo run -- preview resources/bingling_sama.png --nametag BinglingTX
+cargo run -p eidolon-cli -- preview resources/bingling_sama.png --nametag BinglingTX
 ```
 
 ### 多角色场景渲染
@@ -66,8 +66,8 @@ cargo run -- preview resources/bingling_sama.png --nametag BinglingTX
 ![多角色场景预览](docs/scene-preview.png)
 
 ```bash
-cargo run -- render --scene-config scene.json output.png
-cargo run -- preview --scene-config scene.json
+cargo run -p eidolon-cli -- render --scene-config scene.json output.png
+cargo run -p eidolon-cli -- preview --scene-config scene.json
 ```
 
 更多 CLI 选项见 `docs/cli_zh-CN.md`。
