@@ -49,26 +49,26 @@ cargo build
 
 ```bash
 # Minimal — all defaults (classic arms, idle pose, 800×600 PNG)
-cargo run -- render resources/bingling_sama.png
+cargo run -p eidolon-cli -- render resources/bingling_sama.png
 
 # Slim arms, wave pose, WebP output
-cargo run -- render resources/bingling_sama.png out.webp --slim --posture wave
+cargo run -p eidolon-cli -- render resources/bingling_sama.png out.webp --slim --posture wave
 
 # Custom camera angle and zoom
-cargo run -- render resources/bingling_sama.png --cam-yaw 210 --cam-zoom 1.5 --width 1024 --height 1024
+cargo run -p eidolon-cli -- render resources/bingling_sama.png --cam-yaw 210 --cam-zoom 1.5 --width 1024 --height 1024
 
 # Render a player nametag
-cargo run -- render resources/bingling_sama.png --nametag BinglingTX
+cargo run -p eidolon-cli -- render resources/bingling_sama.png --nametag BinglingTX
 
 # Render a procedural animation
-cargo run -- render resources/bingling_sama.png walk.gif --animate --posture walk
+cargo run -p eidolon-cli -- render resources/bingling_sama.png walk.gif --animate --posture walk
 ```
 
 ### Preview in a Window
 
 ```bash
-cargo run -- preview resources/bingling_sama.png
-cargo run -- preview resources/bingling_sama.png --slim --cam-zoom 2.0
+cargo run -p eidolon-cli -- preview resources/bingling_sama.png
+cargo run -p eidolon-cli -- preview resources/bingling_sama.png --slim --cam-zoom 2.0
 ```
 
 ### Multi-Character Scene
@@ -78,8 +78,8 @@ Render multiple characters with independent models (Classic/Slim), equipment (Ca
 ![Multi-Character Scene](docs/scene-preview.png)
 
 ```bash
-cargo run -- render --scene-config scene.json output.png
-cargo run -- preview --scene-config scene.json
+cargo run -p eidolon-cli -- render --scene-config scene.json output.png
+cargo run -p eidolon-cli -- preview --scene-config scene.json
 ```
 
 More CLI options are documented in `docs/cli.md`.
